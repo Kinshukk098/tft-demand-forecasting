@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+
+models/
+outputs/
+lightning_logs/
+logs/
+
+.idea/
+.vscode/
+
+.DS_Store
